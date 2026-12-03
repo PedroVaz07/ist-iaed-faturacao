@@ -840,7 +840,7 @@ void cmd_d(App *app)
 
 void cmd_v(App *app) // v <nome-cliente> <novo-nif>
 {
-    char nome_cliente[50] = '\0';
+    char nome_cliente[50] = "";
     long novo_nif = 0;
     scanf("%s %ld", nome_cliente, &novo_nif);
 
